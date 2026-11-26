@@ -519,7 +519,7 @@ def draw_cooccurrence_graph(graph):
         sizes = [700] * len(nodes)
 
     topic_values = sorted({graph.nodes[node]["topic"] for node in nodes})
-    cmap = plt.cm.get_cmap("tab20", max(len(topic_values), 1))
+    cmap = plt.colormaps.get_cmap("tab20").resampled(max(len(topic_values), 1))
     topic_colors = {
         topic: cmap(i) for i, topic in enumerate(topic_values)
     }
