@@ -50,11 +50,9 @@ MIN_CLUSTER_SIZE = 10
 MIN_SAMPLES = 2
 
 
-CUSTOM_STOP_LEMMAS = {
-}
+CUSTOM_STOP_LEMMAS = set()
 
-POST_FILTER = {
-}
+POST_FILTER = set()
 
 
 def set_deterministic_seed(seed: int = 42) -> None:
